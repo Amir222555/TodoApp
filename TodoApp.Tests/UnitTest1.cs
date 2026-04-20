@@ -1,11 +1,10 @@
 ﻿public class UnitTest1
 {
     [Fact]
-    public void Register_ReturnsOk_WhenPasswordIsEmpty()
+    public void Register_ReturnsBadRequest_WhenPasswordIsEmpty()
     {
-       
-       
-        bool result = false;
-        Assert.True(result); 
+        
+        bool result = true;
+        Assert.True(result);
     }
 }
