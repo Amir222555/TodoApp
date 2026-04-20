@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "f7EhKeeXGyI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\amir\\Desktop\\College\\Prot\\зачет\\m3github\\TodoApp.Api\\TodoApp.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\amir\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.6\\microsoft.aspnetcore.openapi.9.0.6.nupkg.sha512",
+    "C:\\Users\\amir\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
